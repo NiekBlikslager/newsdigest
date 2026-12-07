@@ -1,246 +1,6 @@
 {
- "last_sent_date": "2026-12-06",
+ "last_sent_date": "2026-12-07",
  "seen": [
-  {
-   "date": "2026-11-22",
-   "title": "Iran war live: Iran targets US bases in Bahrain; Houthi strikes continue",
-   "link": "https://www.aljazeera.com/news/liveblog/2026/11/21/iran-war-live-iran-targets-us-military-in-bahrain-houthi-strikes-continue?traffic_source=rss"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Iran faces a ‘silent economic war’, says Iranian president",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/21/iran-faces-a-silent-economic-war-says-iranian-president?traffic_source=rss"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Fighting a Radical Militia Was Not Part of the Plan",
-   "link": "https://www.theatlantic.com/international/2026/11/houthis-saudi-arabia-war/689532/?utm_source=feed"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Iran-oorlog: aanvallen op Amerikaanse bases in Bahrein, Houthi's houden Saoedi-Arabië in de houdgreep",
-   "link": "https://www.aljazeera.com/news/liveblog/2026/11/21/iran-war-live-iran-targets-us-military-in-bahrain-houthi-strikes-continue?traffic_source=rss"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Iran-oorlog: aanvallen op Amerikaanse bases in Bahrein, Houthi's houden Saoedi-Arabië in de houdgreep",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/21/iran-faces-a-silent-economic-war-says-iranian-president?traffic_source=rss"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Iran-oorlog: aanvallen op Amerikaanse bases in Bahrein, Houthi's houden Saoedi-Arabië in de houdgreep",
-   "link": "https://www.theatlantic.com/international/2026/11/houthis-saudi-arabia-war/689532/?utm_source=feed"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "International UN talks on controlling use of autonomous weapons collapse",
-   "link": "https://www.theguardian.com/technology/2026/nov/21/international-talks-control-ai-autonomous-weapons-collapse"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Akkoord over moordrobots verder uit zicht, VS en Rusland willen niet",
-   "link": "https://www.volkskrant.nl/economie/akkoord-over-moordrobots-verder-uit-zicht-vs-en-rusland-willen-niet~b7a6b41d/"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "VN-gesprekken over autonome wapens lopen vast",
-   "link": "https://www.theguardian.com/technology/2026/nov/21/international-talks-control-ai-autonomous-weapons-collapse"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "VN-gesprekken over autonome wapens lopen vast",
-   "link": "https://www.volkskrant.nl/economie/akkoord-over-moordrobots-verder-uit-zicht-vs-en-rusland-willen-niet~b7a6b41d/"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Fight over fossil fuels leaves COP31 climate talks in deadlock",
-   "link": "https://www.bbc.co.uk/news/articles/c6ly5w40eg07o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Fossil fuel impasse pushes COP31 climate talks into second day of overtime",
-   "link": "https://www.aljazeera.com/news/2026/11/22/fossil-fuel-impasse-pushes-cop31-climate-talks-into-second-day-of-overtime?traffic_source=rss"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Diplomats race to compromise on fossil fuels as Cop31 teeters on brink of failure – as it happened",
-   "link": "https://www.theguardian.com/environment/live/2026/nov/21/cop31-climate-deal-latest-news-updates"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "China commits to low-carbon electrification and help for others to improve",
-   "link": "https://www.theguardian.com/environment/2026/nov/21/china-commits-low-carbon-electrification-help-others-improve"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "COP31 in verlenging: strijd over fossiele brandstoffen houdt klimaattop vast",
-   "link": "https://www.aljazeera.com/news/2026/11/22/fossil-fuel-impasse-pushes-cop31-climate-talks-into-second-day-of-overtime?traffic_source=rss"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "COP31 in verlenging: strijd over fossiele brandstoffen houdt klimaattop vast",
-   "link": "https://www.bbc.co.uk/news/articles/c6ly5w40eg07o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "COP31 in verlenging: strijd over fossiele brandstoffen houdt klimaattop vast",
-   "link": "https://www.theguardian.com/environment/live/2026/nov/21/cop31-climate-deal-latest-news-updates"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "COP31 in verlenging: strijd over fossiele brandstoffen houdt klimaattop vast",
-   "link": "https://www.theguardian.com/environment/2026/nov/21/china-commits-low-carbon-electrification-help-others-improve"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Costa cuts proposed EU budget by €44B",
-   "link": "https://www.politico.eu/article/costa-cuts-proposed-eu-budget-by-44billion-euros/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "EU-president: Europa moet Big Tech-bedrijven gaan belasten",
-   "link": "https://www.nrc.nl/nieuws/2026/11/21/eu-president-europa-moet-big-tech-bedrijven-gaan-belasten-a4941983"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Costa revives EU digital tax proposal in bid to reach agreement on budget",
-   "link": "https://www.ft.com/content/2e9c54a8-e2c5-4334-8141-9791267ae3c3?syn-25a6b1a6=1"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Costa snijdt in EU-begroting en wil techbelasting",
-   "link": "https://www.politico.eu/article/costa-cuts-proposed-eu-budget-by-44billion-euros/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Costa snijdt in EU-begroting en wil techbelasting",
-   "link": "https://www.nrc.nl/nieuws/2026/11/21/eu-president-europa-moet-big-tech-bedrijven-gaan-belasten-a4941983"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Costa snijdt in EU-begroting en wil techbelasting",
-   "link": "https://www.ft.com/content/2e9c54a8-e2c5-4334-8141-9791267ae3c3?syn-25a6b1a6=1"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Indonesia, EU sign ‘ambitious’ trade deal",
-   "link": "https://www.scmp.com/news/asia/southeast-asia/article/3375341/indonesia-eu-sign-ambitious-trade-deal"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "EU en Indonesië ondertekenen handelsakkoord",
-   "link": "https://www.scmp.com/news/asia/southeast-asia/article/3375341/indonesia-eu-sign-ambitious-trade-deal"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Sonde onderzoekt ijs en mysterieuze holtes Mercurius na reis van 8 jaar",
-   "link": "https://nos.nl/l/2640451"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "BepiColombo bereikt Mercurius na acht jaar",
-   "link": "https://nos.nl/l/2640451"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "AI may not work like the human brain after all, scientists discover",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261120075701.htm"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Nieuw onderzoek: AI werkt mogelijk anders dan het menselijk brein",
-   "link": "https://www.sciencedaily.com/releases/2026/11/261120075701.htm"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "How measles spread across the world",
-   "link": "https://www.ft.com/content/a71192b7-708c-4bd4-abb6-31c82113794a?syn-25a6b1a6=1"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Mazelen verspreiden zich opnieuw over de wereld",
-   "link": "https://www.ft.com/content/a71192b7-708c-4bd4-abb6-31c82113794a?syn-25a6b1a6=1"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "'I'll try sooner or later' - Tadej Pogačar says he will attempt three Grand Tours in a single season, but not in 2027",
-   "link": "https://www.cyclingnews.com/pro-cycling/teams-riders/ill-try-sooner-or-later-tadej-pogacar-says-he-will-attempt-three-grand-tours-in-a-single-season-but-not-in-2027/"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Vollering is considering taking on all three Grand Tours in 2027",
-   "link": "https://escapecollective.com/vollering-is-considering-taking-on-all-three-grand-tours-in-2027/"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Grand Tour planning begins as Roglič joins renewed GC project at NSN",
-   "link": "https://escapecollective.com/grand-tour-planning-begins-as-roglic-joins-renewed-gc-project-at-nsn/"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Roglič naar NSN en Pogačar over drie grote rondes",
-   "link": "https://www.cyclingnews.com/pro-cycling/teams-riders/ill-try-sooner-or-later-tadej-pogacar-says-he-will-attempt-three-grand-tours-in-a-single-season-but-not-in-2027/"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Roglič naar NSN en Pogačar over drie grote rondes",
-   "link": "https://escapecollective.com/grand-tour-planning-begins-as-roglic-joins-renewed-gc-project-at-nsn/"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Roglič naar NSN en Pogačar over drie grote rondes",
-   "link": "https://escapecollective.com/vollering-is-considering-taking-on-all-three-grand-tours-in-2027/"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Voormalig UCI-voorzitter sceptisch over Collective Cycling Group: \"Begrijp niet waarom wielrennen meer op F1 moet lijken\"",
-   "link": "https://www.wielerflits.nl/nieuws/voormalig-uci-voorzitter-kraakt-collective-cycling-group-volledig-af-begrijp-niet-waarom-wielrennen-meer-op-f1-moet-lijken/"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Middle East Instability Hits WorldTour Team and UCI Calendar",
-   "link": "https://velo.outsideonline.com/road/road-racing/alula-exits-backing-worldtour-team-plus-uci-race/"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Oud-UCI-baas Cookson kraakt Collective Cycling Group",
-   "link": "https://www.wielerflits.nl/nieuws/voormalig-uci-voorzitter-kraakt-collective-cycling-group-volledig-af-begrijp-niet-waarom-wielrennen-meer-op-f1-moet-lijken/"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Oud-UCI-baas Cookson kraakt Collective Cycling Group",
-   "link": "https://velo.outsideonline.com/road/road-racing/alula-exits-backing-worldtour-team-plus-uci-race/"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "‘Little room for error’: what a debt-laden cloud computing company says about the AI boom",
-   "link": "https://www.theguardian.com/business/2026/nov/21/debt-laden-cloud-computing-company-coreweave-ai-boom"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Tech suppliers hike AI server prices up to 45% months after deals are signed",
-   "link": "https://www.ft.com/content/dd2a6594-6146-4ff1-ac8e-54749c1fc99f?syn-25a6b1a6=1"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "CoreWeave als symbool van risico's in de AI-hausse",
-   "link": "https://www.theguardian.com/business/2026/nov/21/debt-laden-cloud-computing-company-coreweave-ai-boom"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "CoreWeave als symbool van risico's in de AI-hausse",
-   "link": "https://www.ft.com/content/dd2a6594-6146-4ff1-ac8e-54749c1fc99f?syn-25a6b1a6=1"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Spitting Image co-creator Peter Fluck dies aged 85",
-   "link": "https://www.bbc.co.uk/news/articles/cm3vg9dqr6zyo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "date": "2026-11-22",
-   "title": "Spitting Image-bedenker Peter Fluck overleden",
-   "link": "https://www.bbc.co.uk/news/articles/cm3vg9dqr6zyo?at_medium=RSS&at_campaign=rss"
-  },
   {
    "date": "2026-11-23",
    "title": "'Bittere tegenslag': experts vrezen gevolgen voor volgende klimaattoppen",
@@ -3275,156 +3035,189 @@
    "date": "2026-12-06",
    "title": "Badenoch noemt Netflix-belasting voor BBC onredelijk",
    "link": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Eisenkot heeft Israëlisch minderheidskabinet rond, einde premierschap Netanyahu dichtbij",
+   "link": "https://nos.nl/l/2642642"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Eisenkot krijgt minderheidsregering rond: einde in zicht voor Netanyahu",
+   "link": "https://www.volkskrant.nl/buitenland/eisenkot-krijgt-minderheidsregering-rond-einde-in-zicht-voor-netanyahu~b6e2519d/"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Eisenkot wants to be different from Netanyahu",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/eisenkot-wants-to-be-different-from-netanyahu?traffic_source=rss"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Israëlische oppositieleider heeft coalitie rond: einde tijdperk-Netanyahu nabij",
+   "link": "https://www.nu.nl/buitenland/6418481/israelische-oppositieleider-heeft-coalitie-rond-einde-tijdperk-netanyahu-nabij.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "6/12 in Nieuwsuur: Vervangt Eisenkot Netanyahu? • De eerste AfD-premier • Filmhit Fjord",
+   "link": "https://nos.nl/l/2642577"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "The Eisenkot Doctrine",
+   "link": "https://www.foreignaffairs.com/israel/eisenkot-doctrine"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Eisenkot vormt Israëlisch minderheidskabinet; einde-Netanyahu in zicht",
+   "link": "https://nos.nl/l/2642642"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Eisenkot vormt Israëlisch minderheidskabinet; einde-Netanyahu in zicht",
+   "link": "https://www.nu.nl/buitenland/6418481/israelische-oppositieleider-heeft-coalitie-rond-einde-tijdperk-netanyahu-nabij.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Eisenkot vormt Israëlisch minderheidskabinet; einde-Netanyahu in zicht",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/eisenkot-wants-to-be-different-from-netanyahu?traffic_source=rss"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Eisenkot vormt Israëlisch minderheidskabinet; einde-Netanyahu in zicht",
+   "link": "https://www.foreignaffairs.com/israel/eisenkot-doctrine"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Inside the German far right’s plan to take real power and humiliate Merz",
+   "link": "https://www.politico.eu/article/inside-german-far-right-plan-to-take-power-humiliate-merz/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Germany at ‘watershed moment’ as AfD nears power in Saxony-Anhalt",
+   "link": "https://www.ft.com/content/901e233d-866b-4ea8-aa46-ca83f254997b?syn-25a6b1a6=1"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Saksen-Anhalt: AfD kan voor het eerst een deelstaat gaan leiden",
+   "link": "https://www.politico.eu/article/inside-german-far-right-plan-to-take-power-humiliate-merz/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Saksen-Anhalt: AfD kan voor het eerst een deelstaat gaan leiden",
+   "link": "https://www.ft.com/content/901e233d-866b-4ea8-aa46-ca83f254997b?syn-25a6b1a6=1"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Een 'ondemocratisch' partijverbod om de democratie te beschermen?",
+   "link": "https://nos.nl/l/2642576"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Voorstel voor ledenplicht zet toekomst PVV op het spel: wat wil de Kamer?",
+   "link": "https://www.nu.nl/politiek/6418820/voorstel-voor-ledenplicht-zet-toekomst-pvv-op-het-spel-wat-wil-de-kamer.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Eerste partijenwet: Kamer debatteert over partijverbod en ledenplicht",
+   "link": "https://nos.nl/l/2642576"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Eerste partijenwet: Kamer debatteert over partijverbod en ledenplicht",
+   "link": "https://www.nu.nl/politiek/6418820/voorstel-voor-ledenplicht-zet-toekomst-pvv-op-het-spel-wat-wil-de-kamer.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Spermabanken werkten met te oude zaaddonoren, wensouders wisten van niks",
+   "link": "https://nos.nl/l/2642181"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Spermabanken gebruikten te oude donoren",
+   "link": "https://nos.nl/l/2642181"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Een nieuwe baan kan zomaar een gat slaan in je pensioen",
+   "link": "https://www.ftm.nl/artikelen/nieuwe-baan-kan-je-veel-pensioen-kosten"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "The case for collective defined contribution pension schemes",
+   "link": "https://www.ft.com/content/f013fe97-75a8-4c54-a602-dff90ba95ab4?syn-25a6b1a6=1"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Een nieuwe baan kan een gat in je pensioen slaan",
+   "link": "https://www.ftm.nl/artikelen/nieuwe-baan-kan-je-veel-pensioen-kosten"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Een nieuwe baan kan een gat in je pensioen slaan",
+   "link": "https://www.ft.com/content/f013fe97-75a8-4c54-a602-dff90ba95ab4?syn-25a6b1a6=1"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Hedgefondsen zorgen voor schommelingen op de graanmarkt en zetten boeren in de VS onder druk",
+   "link": "https://www.ftm.nl/artikelen/speculeren-op-marktprijzen-graan-brengt-boeren-vs-in-het-nauw"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Hedgefondsen drukken de graanmarkt en brengen Amerikaanse boeren in nood",
+   "link": "https://www.ftm.nl/artikelen/speculeren-op-marktprijzen-graan-brengt-boeren-vs-in-het-nauw"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+   "link": "https://www.nature.com/articles/d41586-026-03994-0"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "OpenAI: AI zou het vermoeden van Poincaré hebben omgekeerd",
+   "link": "https://www.nature.com/articles/d41586-026-03994-0"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "A hidden and potentially curable cause of high blood pressure may affect millions",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261203012630.htm"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Verborgen oorzaak van hoge bloeddruk mogelijk beter op te sporen",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261203012630.htm"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "American* Yaseen Abdalla runs 2:03:30 in Valencia: Are we witnessing a treadmill revolution in the marathon?",
+   "link": "https://www.letsrun.com/news/2026/12/american-yaseen-abdalla-runs-20330-in-valencia-are-we-witnessing-a-treadmill-revolution-in-the-marathon/"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Abdalla loopt 2.03.30 in Valencia: revolutie door loopbandtraining?",
+   "link": "https://www.letsrun.com/news/2026/12/american-yaseen-abdalla-runs-20330-in-valencia-are-we-witnessing-a-treadmill-revolution-in-the-marathon/"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Titanenstrijd is terug: Van 't Wout en Dandjinou verdelen shorttrackgoud in Peking",
+   "link": "https://nos.nl/l/2642358"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Van 't Wout pakt goud en zilver in Peking",
+   "link": "https://nos.nl/l/2642358"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Trump posthumously pardons jazz legend Billie Holiday",
+   "link": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Trump geeft Billie Holiday postuum gratie",
+   "link": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss"
   }
  ],
  "digests": [
-  {
-   "date": "2026-11-22",
-   "items": [
-    {
-     "headline": "Iran-oorlog: aanvallen op Amerikaanse bases in Bahrein, Houthi's houden Saoedi-Arabië in de houdgreep",
-     "section": "Wereld",
-     "source_ids": [
-      "1453db92e2",
-      "e14c511a44",
-      "4f10d1028a"
-     ],
-     "links": [
-      "https://www.aljazeera.com/news/liveblog/2026/11/21/iran-war-live-iran-targets-us-military-in-bahrain-houthi-strikes-continue?traffic_source=rss",
-      "https://www.aljazeera.com/video/newsfeed/2026/11/21/iran-faces-a-silent-economic-war-says-iranian-president?traffic_source=rss",
-      "https://www.theatlantic.com/international/2026/11/houthis-saudi-arabia-war/689532/?utm_source=feed"
-     ]
-    },
-    {
-     "headline": "VN-gesprekken over autonome wapens lopen vast",
-     "section": "Wereld",
-     "source_ids": [
-      "158994b8ae",
-      "1c1109190a"
-     ],
-     "links": [
-      "https://www.theguardian.com/technology/2026/nov/21/international-talks-control-ai-autonomous-weapons-collapse",
-      "https://www.volkskrant.nl/economie/akkoord-over-moordrobots-verder-uit-zicht-vs-en-rusland-willen-niet~b7a6b41d/"
-     ]
-    },
-    {
-     "headline": "COP31 in verlenging: strijd over fossiele brandstoffen houdt klimaattop vast",
-     "section": "Economie, wonen en klimaat",
-     "source_ids": [
-      "040c95d5f0",
-      "ad9ab7d275",
-      "398adce4c4"
-     ],
-     "links": [
-      "https://www.aljazeera.com/news/2026/11/22/fossil-fuel-impasse-pushes-cop31-climate-talks-into-second-day-of-overtime?traffic_source=rss",
-      "https://www.bbc.co.uk/news/articles/c6ly5w40eg07o?at_medium=RSS&at_campaign=rss",
-      "https://www.theguardian.com/environment/live/2026/nov/21/cop31-climate-deal-latest-news-updates",
-      "https://www.theguardian.com/environment/2026/nov/21/china-commits-low-carbon-electrification-help-others-improve"
-     ]
-    },
-    {
-     "headline": "Costa snijdt in EU-begroting en wil techbelasting",
-     "section": "Economie, wonen en klimaat",
-     "source_ids": [
-      "21f0894f50",
-      "8d5a0b3639",
-      "b0ade293fb"
-     ],
-     "links": [
-      "https://www.politico.eu/article/costa-cuts-proposed-eu-budget-by-44billion-euros/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "https://www.nrc.nl/nieuws/2026/11/21/eu-president-europa-moet-big-tech-bedrijven-gaan-belasten-a4941983",
-      "https://www.ft.com/content/2e9c54a8-e2c5-4334-8141-9791267ae3c3?syn-25a6b1a6=1"
-     ]
-    },
-    {
-     "headline": "EU en Indonesië ondertekenen handelsakkoord",
-     "section": "Economie, wonen en klimaat",
-     "source_ids": [
-      "73dd805e1b"
-     ],
-     "links": [
-      "https://www.scmp.com/news/asia/southeast-asia/article/3375341/indonesia-eu-sign-ambitious-trade-deal"
-     ]
-    },
-    {
-     "headline": "BepiColombo bereikt Mercurius na acht jaar",
-     "section": "Wetenschap en gezondheid",
-     "source_ids": [
-      "c020c907d9"
-     ],
-     "links": [
-      "https://nos.nl/l/2640451"
-     ]
-    },
-    {
-     "headline": "Nieuw onderzoek: AI werkt mogelijk anders dan het menselijk brein",
-     "section": "Wetenschap en gezondheid",
-     "source_ids": [
-      "9a7d621603"
-     ],
-     "links": [
-      "https://www.sciencedaily.com/releases/2026/11/261120075701.htm"
-     ]
-    },
-    {
-     "headline": "Mazelen verspreiden zich opnieuw over de wereld",
-     "section": "Wetenschap en gezondheid",
-     "source_ids": [
-      "0f4e25c207"
-     ],
-     "links": [
-      "https://www.ft.com/content/a71192b7-708c-4bd4-abb6-31c82113794a?syn-25a6b1a6=1"
-     ]
-    },
-    {
-     "headline": "Roglič naar NSN en Pogačar over drie grote rondes",
-     "section": "Sport",
-     "source_ids": [
-      "b861866fa4",
-      "c54a93acba"
-     ],
-     "links": [
-      "https://www.cyclingnews.com/pro-cycling/teams-riders/ill-try-sooner-or-later-tadej-pogacar-says-he-will-attempt-three-grand-tours-in-a-single-season-but-not-in-2027/",
-      "https://escapecollective.com/grand-tour-planning-begins-as-roglic-joins-renewed-gc-project-at-nsn/",
-      "https://escapecollective.com/vollering-is-considering-taking-on-all-three-grand-tours-in-2027/"
-     ]
-    },
-    {
-     "headline": "Oud-UCI-baas Cookson kraakt Collective Cycling Group",
-     "section": "Sport",
-     "source_ids": [
-      "d1979000c3",
-      "fe5fd29ef5"
-     ],
-     "links": [
-      "https://www.wielerflits.nl/nieuws/voormalig-uci-voorzitter-kraakt-collective-cycling-group-volledig-af-begrijp-niet-waarom-wielrennen-meer-op-f1-moet-lijken/",
-      "https://velo.outsideonline.com/road/road-racing/alula-exits-backing-worldtour-team-plus-uci-race/"
-     ]
-    },
-    {
-     "headline": "CoreWeave als symbool van risico's in de AI-hausse",
-     "section": "Tech",
-     "source_ids": [
-      "8e797836f2",
-      "f517e7ee2f"
-     ],
-     "links": [
-      "https://www.theguardian.com/business/2026/nov/21/debt-laden-cloud-computing-company-coreweave-ai-boom",
-      "https://www.ft.com/content/dd2a6594-6146-4ff1-ac8e-54749c1fc99f?syn-25a6b1a6=1"
-     ]
-    },
-    {
-     "headline": "Spitting Image-bedenker Peter Fluck overleden",
-     "section": "Het roddelverhaal van de dag",
-     "source_ids": [
-      "11354a9518"
-     ],
-     "links": [
-      "https://www.bbc.co.uk/news/articles/cm3vg9dqr6zyo?at_medium=RSS&at_campaign=rss"
-     ]
-    }
-   ]
-  },
   {
    "date": "2026-11-23",
    "items": [
@@ -5393,6 +5186,133 @@
      ],
      "links": [
       "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "items": [
+    {
+     "headline": "Eisenkot vormt Israëlisch minderheidskabinet; einde-Netanyahu in zicht",
+     "section": "Wereld",
+     "source_ids": [
+      "53d5ffcf28",
+      "d9816a675b",
+      "f9fc20562f",
+      "09cb15b879"
+     ],
+     "links": [
+      "https://nos.nl/l/2642642",
+      "https://www.nu.nl/buitenland/6418481/israelische-oppositieleider-heeft-coalitie-rond-einde-tijdperk-netanyahu-nabij.html",
+      "https://www.aljazeera.com/video/newsfeed/2026/12/7/eisenkot-wants-to-be-different-from-netanyahu?traffic_source=rss",
+      "https://www.foreignaffairs.com/israel/eisenkot-doctrine"
+     ]
+    },
+    {
+     "headline": "Saksen-Anhalt: AfD kan voor het eerst een deelstaat gaan leiden",
+     "section": "Wereld",
+     "source_ids": [
+      "b2fb373251",
+      "f96b819399"
+     ],
+     "links": [
+      "https://www.politico.eu/article/inside-german-far-right-plan-to-take-power-humiliate-merz/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "https://www.ft.com/content/901e233d-866b-4ea8-aa46-ca83f254997b?syn-25a6b1a6=1"
+     ]
+    },
+    {
+     "headline": "Eerste partijenwet: Kamer debatteert over partijverbod en ledenplicht",
+     "section": "Nederland",
+     "source_ids": [
+      "48056df208",
+      "e981b02bd0"
+     ],
+     "links": [
+      "https://nos.nl/l/2642576",
+      "https://www.nu.nl/politiek/6418820/voorstel-voor-ledenplicht-zet-toekomst-pvv-op-het-spel-wat-wil-de-kamer.html"
+     ]
+    },
+    {
+     "headline": "Spermabanken gebruikten te oude donoren",
+     "section": "Nederland",
+     "source_ids": [
+      "fd9dedf360"
+     ],
+     "links": [
+      "https://nos.nl/l/2642181"
+     ]
+    },
+    {
+     "headline": "Een nieuwe baan kan een gat in je pensioen slaan",
+     "section": "Economie, wonen en klimaat",
+     "source_ids": [
+      "33d99bbf8a",
+      "c3d86f23dc"
+     ],
+     "links": [
+      "https://www.ftm.nl/artikelen/nieuwe-baan-kan-je-veel-pensioen-kosten",
+      "https://www.ft.com/content/f013fe97-75a8-4c54-a602-dff90ba95ab4?syn-25a6b1a6=1"
+     ]
+    },
+    {
+     "headline": "Hedgefondsen drukken de graanmarkt en brengen Amerikaanse boeren in nood",
+     "section": "Economie, wonen en klimaat",
+     "source_ids": [
+      "62d7bbce92"
+     ],
+     "links": [
+      "https://www.ftm.nl/artikelen/speculeren-op-marktprijzen-graan-brengt-boeren-vs-in-het-nauw"
+     ]
+    },
+    {
+     "headline": "OpenAI: AI zou het vermoeden van Poincaré hebben omgekeerd",
+     "section": "Wetenschap en gezondheid",
+     "source_ids": [
+      "25ada52f25"
+     ],
+     "links": [
+      "https://www.nature.com/articles/d41586-026-03994-0"
+     ]
+    },
+    {
+     "headline": "Verborgen oorzaak van hoge bloeddruk mogelijk beter op te sporen",
+     "section": "Wetenschap en gezondheid",
+     "source_ids": [
+      "ed2d73e737"
+     ],
+     "links": [
+      "https://www.sciencedaily.com/releases/2026/12/261203012630.htm"
+     ]
+    },
+    {
+     "headline": "Abdalla loopt 2.03.30 in Valencia: revolutie door loopbandtraining?",
+     "section": "Sport",
+     "source_ids": [
+      "6e0236cc21"
+     ],
+     "links": [
+      "https://www.letsrun.com/news/2026/12/american-yaseen-abdalla-runs-20330-in-valencia-are-we-witnessing-a-treadmill-revolution-in-the-marathon/"
+     ]
+    },
+    {
+     "headline": "Van 't Wout pakt goud en zilver in Peking",
+     "section": "Sport",
+     "source_ids": [
+      "fb49636653"
+     ],
+     "links": [
+      "https://nos.nl/l/2642358"
+     ]
+    },
+    {
+     "headline": "Trump geeft Billie Holiday postuum gratie",
+     "section": "Het roddelverhaal van de dag",
+     "source_ids": [
+      "3db4acb0cf"
+     ],
+     "links": [
+      "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss"
      ]
     }
    ]
