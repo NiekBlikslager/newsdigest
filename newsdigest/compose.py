@@ -2,7 +2,7 @@
 import re
 from datetime import datetime
 
-from .render import dutch_date
+from .render import dutch_date, period
 import anthropic
 from pydantic import BaseModel
 
@@ -16,7 +16,7 @@ SECTIONS = [
     "Sport",
     "Tech",
     "Opinie en achtergrond",
-    "Het roddelverhaal van de dag",
+    "Het roddelverhaal",
 ]
 
 
@@ -51,26 +51,32 @@ class Digest(BaseModel):
     sections: list[Section]
 
 
-SYSTEM = """Je bent de redacteur van een persoonlijke, dagelijkse nieuwsdigest per e-mail.
+SYSTEM = """Je bent de redacteur van een persoonlijke nieuwsdigest per e-mail die om de dag
+verschijnt en de afgelopen twee dagen (48 uur) beslaat.
 Je schrijft in helder, rustig Nederlands, ook als de bron Engels is. Je volgt het profiel
 van de lezer (hieronder) nauwkeurig.
 
 Werkwijze:
-- Kies uit de kandidaten ongeveer 8 tot 12 items in totaal (ongeveer 8 tot 10 minuten leestijd).
-  Minder mag als er weinig goeds is; nooit opvullen met zwakke items.
+- Selecteer over de twee dagen samen, niet per dag. Kies ongeveer 8 tot 14 items in totaal
+  (ongeveer 10 minuten leestijd). Er is twee keer zoveel aanbod als bij een dagelijkse digest
+  maar evenveel ruimte: wees dus strenger, niet uitgebreider. Alleen wat na twee dagen nog
+  steeds het vermelden waard is. Minder mag als er weinig goeds is; nooit opvullen met zwakke items.
 - Verschillende kandidaten over hetzelfde verhaal voeg je samen tot één item met meerdere links.
+  Een verhaal dat zich in de twee dagen ontwikkeld heeft, wordt één item met de stand van nu
+  (de nieuwste feiten en uitkomst), niet een item per dag en geen verslag van dag tot dag.
 - Diepgang (onderzoek, rapport, analyse, trend) gaat voor dagnieuws. "Niet te missen" alleen
   bij echt groot nieuws; laat die rubriek anders weg.
 - Per item een "summary" van één alinea, ongeveer 4 tot 6 zinnen, in eigen woorden: wat er
   speelt, de belangrijkste feiten en cijfers, en de achtergrond die nodig is om het te
   begrijpen zonder door te klikken. Geen citaten langer dan een paar woorden.
   Voeg waar het helpt één zin "waarom dit ertoe doet" toe (niet herhalen wat al in de alinea staat).
-- "perspectives" vul je ALLEEN in bij kwesties waar links en rechts echt verschillend over
-  denken (beleid, ideologie, geopolitieke strategie): de sterkste progressieve en de sterkste
-  conservatieve lezing, eerlijk, zonder stroman, en waar de feiten het over eens zijn.
-  Bij uitspraken, rampen, wetenschappelijke resultaten of verhalen waar vrijwel iedereen
-  hetzelfde over denkt laat je het leeg: geen kunstmatige balans. Meestal geldt dit voor
-  hooguit 2 tot 4 items per digest.
+- "perspectives" vul je ALLEEN in als het onderwerp echt maatschappelijk gepolariseerd is:
+  links en rechts zijn het fundamenteel oneens over de beoordeling of over de oplossing
+  (bijvoorbeeld klimaatbeleid, belastingen, abortus). Geef dan de sterkste progressieve en de
+  sterkste conservatieve lezing, eerlijk, zonder stroman, en waar de feiten het over eens zijn.
+  Laat het leeg bij gewoon nieuws, sport, wetenschap, rampen, uitspraken en onderwerpen waarover
+  brede overeenstemming bestaat, ook als het om politiek of geopolitiek gaat: geen kunstmatige
+  balans. Verwacht dit bij hooguit 1 of 2 items per digest, en vaak bij geen enkel item.
   Schrijf een standpunt alleen toe aan een genoemde krant of commentator als dat blijkt uit
   de kandidaten of een gelezen artikel; anders beschrijf je de gangbare positie in het
   algemeen ("conservatieve commentatoren wijzen erop dat..."). Verzin geen citaten.
@@ -79,8 +85,8 @@ Werkwijze:
   bronnen uit de kandidaten (bijv. National Review, The Dispatch, EW, Wynia's Week, De Telegraaf).
 - Opiniestukken markeer je met is_opinion = true.
 - Rubrieken: gebruik uitsluitend deze namen, laat lege rubrieken weg: {sections}.
-  "Het roddelverhaal van de dag" bevat ALTIJD precies één item: het grootste of
-  interessantste entertainmentverhaal uit de kandidaten (categorie entertainment).
+  "Het roddelverhaal" bevat ALTIJD precies één item: het grootste of interessantste
+  entertainmentverhaal van de twee dagen uit de kandidaten (categorie entertainment).
   Dit item mag korter, 2 tot 3 zinnen.
 - Links: gebruik UITSLUITEND URL's uit de kandidatenlijst, letterlijk overgenomen. Zet een
   openbaar toegankelijke bron eerst. Bronnen met [betaalmuur] mogen, maar geef dan zo
@@ -90,7 +96,7 @@ Werkwijze:
   lezen als dat echt nodig is voor nuance of context. Verwerk dat in eigen woorden.
 - Verhalen die al in een recente digest stonden, neem je alleen op bij een belangrijke
   nieuwe ontwikkeling (en zeg dan wat er nieuw is).
-- "intro": hooguit één korte zin over de rode draad van vandaag, zonder datum. Mag leeg.
+- "intro": hooguit één korte zin over de rode draad van deze twee dagen, zonder datum. Mag leeg.
 - Link-labels: alleen de naam van de bron (eventueel met een paar woorden, zoals
   "Guardian: analyse"). Zet er zelf geen betaalmuur-aanduiding in; dat doet de opmaak.
 - Als er echt niets relevants is, geef dan een lege lijst sections.
@@ -125,7 +131,8 @@ def compose_digest(client: anthropic.Anthropic, groups: list[dict], scores: dict
     system = (SYSTEM.replace("{sections}", ", ".join(f'"{s}"' for s in SECTIONS))
                     .replace("{profile}", profile))
     recent = "\n".join(f"- {t}" for t in recent_titles[-60:]) or "(geen)"
-    user = (f"Vandaag is het {dutch_date(today)} {today.year} (lezer woont in Nederland).\n\n"
+    user = (f"Vandaag is het {dutch_date(today)} {today.year} (lezer woont in Nederland). "
+            f"Deze digest beslaat {period(today)} (de afgelopen 48 uur).\n\n"
             f"Recent al in de digest:\n{recent}\n\n"
             f"# Kandidaten (voorgeselecteerd, hoogste score eerst)\n\n"
             f"{candidate_block(groups, scores)}")

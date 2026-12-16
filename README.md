@@ -1,15 +1,15 @@
 # Persoonlijke nieuwsdigest
 
-Elke ochtend rond 06:45 (Amsterdamse tijd) een rustige nieuwsmail: grotere verhalen,
-onderzoek en achtergrond in plaats van een nieuwsticker. Volledig geautomatiseerd met
+Om de dag om 07:00 (Amsterdamse tijd) een rustige nieuwsmail over de afgelopen twee
+dagen: grotere verhalen, onderzoek en achtergrond in plaats van een nieuwsticker. Volledig geautomatiseerd met
 GitHub Actions, de Claude API en Resend.
 
 ## Hoe het werkt
 
 ```
 RSS-feeds ──> verzamelen ──> ontdubbelen ──> scoren ──> samenstellen ──> mail
-(config/      (laatste 24u,  (zelfde verhaal  (Claude Haiku:  (Claude Sonnet:   (Resend)
- sources.yaml) ma: 72u)       = één groep;     elke kop 0-10   8-12 items,
+(config/      (laatste 48u)  (zelfde verhaal  (Claude Haiku:  (Claude Sonnet:   (Resend,
+ sources.yaml)                = één groep;     elke kop 0-10   8-14 items,       om 07:00)
                               al verstuurd     t.o.v. je       Nederlands,
                               = weg)           profiel)        met bronnen)
 ```
@@ -18,7 +18,7 @@ RSS-feeds ──> verzamelen ──> ontdubbelen ──> scoren ──> samenste
 |---|---|
 | `config/profile.md` | Jouw interesseprofiel en regels. Gaat letterlijk naar de AI. |
 | `config/sources.yaml` | De lijst met feeds (naam, URL, categorie, betaalmuur ja/nee). |
-| `config/settings.yaml` | Modelnamen, limieten, tijdvenster, e-mailadres, verzendtijd. |
+| `config/settings.yaml` | Modelnamen, limieten, tijdvenster, e-mailadres, verzendritme en -tijd. |
 | `newsdigest/collect.py` | Stap 1: feeds ophalen (een kapotte feed wordt overgeslagen). |
 | `newsdigest/dedupe.py` | Stap 2: dubbele verhalen groeperen, al verstuurde verhalen weghalen. |
 | `newsdigest/scoring.py` | Stap 3: goedkoop model scoort elke kop. |
@@ -26,12 +26,12 @@ RSS-feeds ──> verzamelen ──> ontdubbelen ──> scoren ──> samenste
 | `newsdigest/render.py` | HTML-mail en platte-tekstversie. |
 | `newsdigest/mailer.py` | Stap 5: versturen via Resend (of SMTP). |
 | `newsdigest/state.py` | Onthoudt wat je al kreeg, in `state/state.json`. |
-| `.github/workflows/digest.yml` | Het dagelijkse schema. |
+| `.github/workflows/digest.yml` | Het schema (draait dagelijks, het script beslist of er verstuurd wordt). |
 | `.github/workflows/check-feeds.yml` | Controleert of alle feeds nog werken. |
 
 **Kosten.** Het scoren van ~300 koppen met Claude Haiku kost minder dan een cent. Het
-samenstellen met Claude Sonnet kost naar schatting 8 à 15 cent per dag, dus **ongeveer
-€3-4 per maand** (gemeten: ongeveer $0,10 per run met korte items; met alinea's iets meer). Wil je betere teksten, zet dan in `settings.yaml` `compose: claude-opus-5-5`
+samenstellen met Claude Sonnet kost naar schatting 10 à 20 cent per digest (twee dagen aan
+kandidaten), en er gaan ongeveer 15 digests per maand uit, dus **ongeveer €2-3 per maand**. Wil je betere teksten, zet dan in `settings.yaml` `compose: claude-opus-5-5`
 (ongeveer twee keer zo duur). Harde limieten per run staan onder `limits:`.
 
 ---
@@ -84,7 +84,7 @@ Sleutels komen nooit in de code of in de repository.
 
 1. Ga naar het tabblad **Actions**. Klik zo nodig op *I understand my workflows, go ahead
    and enable them*.
-2. Kies **Daily digest** → **Run workflow** → mode **dry-run** → *Run workflow*.
+2. Kies **Digest (every other day)** → **Run workflow** → mode **dry-run** → *Run workflow*.
    Na 1-3 minuten staat onderaan de run, onder *Artifacts*, `digest-preview`. Download het
    zip-bestand en open `digest.html` in je browser. Er wordt niets gemaild.
 3. Tevreden? Draai hem nog een keer met mode **test**: je krijgt één echte mail met
@@ -92,10 +92,34 @@ Sleutels komen nooit in de code of in de repository.
    *Gratis alternatief:* een dry-run bewaart ook `digest.json`. Zet dat bestand in de map
    `samples/` van de repo en kies mode **send-saved** met dat pad: dan wordt precies die
    digest gemaild, zonder nieuwe Claude-kosten. Handig om alleen de opmaak te testen.
-4. Klaar. Vanaf nu draait het schema elke ochtend vanzelf.
+4. Klaar. Vanaf nu draait het schema vanzelf, om de dag.
 
 Werkt het opslaan van de status niet (fout bij *Save state*)? Zet dan onder
 **Settings → Actions → General → Workflow permissions** *Read and write permissions* aan.
+
+### Om de dag: hoe het script beslist
+
+De workflow draait **elke dag**; het script beslist zelf of vandaag een verzenddag is. Het
+telt het aantal dagen sinds een vaste startdatum (`schedule.anchor_date` in
+`config/settings.yaml`, nu 16 december 2026) en verstuurt alleen als dat aantal even is.
+
+Waarom zo, en niet anders:
+
+- Een cron als `*/2` op de dag van de maand geeft bij de overgang van een maand met 31
+  dagen twee digests achter elkaar (de 31e en de 1e). Tellen vanaf een vaste datum loopt
+  gewoon door over maand- en jaargrenzen.
+- De datum van de laatste digest in `state/state.json` bijhouden en pas na 2 dagen weer
+  versturen klinkt ook goed, maar dan verschuift het ritme: valt een digest uit, dan komt
+  hij een dag later en zit je voortaan op de andere dagen. Mislukt het terugschrijven van
+  de status, dan krijg je twee dagen achter elkaar een mail. De vaste telling hangt van
+  niets af en weet altijd welke dagen verzenddagen zijn.
+- De status wordt nog wel gebruikt als extra rem: op één dag nooit twee keer versturen.
+
+Wil je het ritme een dag opschuiven? Zet `anchor_date` een dag later of eerder.
+
+Elke digest bekijkt de **afgelopen 48 uur** en selecteert over die twee dagen samen: een
+verhaal dat zich in die twee dagen ontwikkeld heeft, wordt één item met de stand van nu.
+De onderwerpregel noemt de twee dagen, bijvoorbeeld *Je digest, 14 en 15 december*.
 
 ### Over het tijdstip
 
@@ -103,25 +127,29 @@ GitHub rekent in UTC en kent geen zomer- of wintertijd, en **slaat geplande runs
 helemaal over**. Daarom start de workflow elk half uur tussen 04:40 en 07:10 UTC. Het
 script kijkt zelf hoe laat het in Amsterdam is:
 
+- geen verzenddag → overslaan;
 - vóór 06:35 → overslaan (in de wintertijd zijn de eerste runs een uur te vroeg);
-- vanaf 06:35 → digest maken en **meteen versturen** zodra hij klaar is (een paar minuten,
-  dus meestal rond 06:45). Valt die run uit, dan pakt een volgende run het een half uur
-  later op;
+- vanaf 06:35 → digest maken (een paar minuten) en **om 07:00 versturen**. Is hij later
+  klaar, dan gaat hij meteen weg. Valt die run uit, dan pakt een volgende run het een
+  half uur later op;
 - al verstuurd vandaag → overslaan (geen dubbele mails);
 - na 10:00 → niet meer versturen.
 
-Een overgeslagen run kost alleen een paar seconden gratis GitHub-tijd. Is er toch niets
-gekomen? Start dan *Daily digest* met mode **now**: dat stuurt de echte digest van vandaag
-meteen (en niet nog een keer als hij al verstuurd is).
+Een overgeslagen run kost alleen een paar seconden gratis GitHub-tijd. Is er op een
+verzenddag toch niets gekomen? Start dan *Digest (every other day)* met mode **now**: dat
+stuurt de echte digest van vandaag (alleen op een verzenddag, en niet nog een keer als hij
+al verstuurd is). Valt een verzenddag helemaal uit, dan komt de volgende digest gewoon
+twee dagen later; het ritme verschuift niet.
 
 **Let op:** GitHub zet geplande workflows uit als een openbare repo 60 dagen geen activiteit
-heeft. Omdat het script elke dag `state/state.json` terugschrijft, gebeurt dat hier niet.
+heeft. Omdat het script om de dag `state/state.json` terugschrijft, gebeurt dat hier niet.
 
 ### Betrouwbaar op tijd: externe wekker (aanbevolen)
 
 De ingebouwde planner van GitHub is onbetrouwbaar: geplande runs komen soms uren te laat
 of helemaal niet. Daarom start een gratis externe dienst de workflow elke ochtend precies
-op tijd. De GitHub-schema's blijven als reserve staan.
+op tijd. De wekker mag gewoon elke dag afgaan: op dagen zonder digest stopt het script na
+een paar seconden. De GitHub-schema's blijven als reserve staan.
 
 **a. Token aanmaken bij GitHub** (alleen recht om workflows in deze repo te starten)
 
@@ -151,14 +179,15 @@ kan hij niet lezen.
 5. Opslaan en eventueel *Test run*: GitHub antwoordt met status **204** als het gelukt is.
    Let op: een test run verstuurt echt de digest van vandaag (als die nog niet verstuurd is).
 
-Mode `now` verstuurt de digest direct en slaat over als hij die dag al verstuurd is, dus
-de wekker en de reserve-runs van GitHub zitten elkaar niet in de weg.
+Mode `now` maakt de digest direct, verstuurt hem om 07:00 en slaat over op dagen zonder
+digest of als hij die dag al verstuurd is, dus de wekker en de reserve-runs van GitHub
+zitten elkaar niet in de weg.
 
 ### Als er iets misgaat
 
 - Een feed die faalt, wordt overgeslagen en onderaan de mail genoemd.
 - Faalt de hele run, dan krijg je een korte foutmail.
-- Is er echt niets relevants, dan krijg je een heel korte mail met die mededeling.
+- Is er in twee dagen echt niets relevants, dan krijg je een heel korte mail met die mededeling.
 - Faalt meer dan de helft van de feeds, dan wordt dat als fout behandeld.
 
 ---
@@ -174,7 +203,8 @@ wijziging geldt vanaf de volgende run.
 
 **Instellingen.** In `config/settings.yaml`: modelnamen (actuele namen:
 <https://docs.claude.com/en/docs/about-claude/models/overview>), aantal koppen en items,
-minimale score, tijdvenster, verzendtijd.
+minimale score, tijdvenster, verzendritme (`every_days`, `anchor_date`) en verzendtijd
+(`send_at`).
 
 **Lokaal draaien** (optioneel, Python 3.10+):
 

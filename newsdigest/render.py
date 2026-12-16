@@ -1,4 +1,5 @@
 """Turn a Digest into a simple HTML mail and a plain-text version."""
+from datetime import timedelta
 from html import escape
 
 DAYS = ["maandag", "dinsdag", "woensdag", "donderdag", "vrijdag", "zaterdag", "zondag"]
@@ -11,8 +12,17 @@ def dutch_date(dt) -> str:
     return f"{DAYS[dt.weekday()]} {dt.day} {MONTHS[dt.month - 1]}"
 
 
+def period(dt) -> str:
+    """The two days a digest sent on `dt` covers (the 48 hours before the send morning),
+    e.g. '14 en 15 december' or '30 november en 1 december'."""
+    a, b = dt - timedelta(days=2), dt - timedelta(days=1)
+    if a.month == b.month:
+        return f"{a.day} en {b.day} {MONTHS[b.month - 1]}"
+    return f"{a.day} {MONTHS[a.month - 1]} en {b.day} {MONTHS[b.month - 1]}"
+
+
 def subject(dt, test: bool = False) -> str:
-    return ("[TEST] " if test else "") + f"Je digest, {dutch_date(dt)}"
+    return ("[TEST] " if test else "") + f"Je digest, {period(dt)}"
 
 
 def link_label(link, paywalled: set[str]) -> str:
@@ -44,7 +54,7 @@ DARK_MODE_CSS = f"""
 
 def render_html(digest, dt, paywalled: set[str], footer: str = "") -> str:
     p = []
-    preheader = digest.intro or "Je dagelijkse digest"
+    preheader = digest.intro or f"Je digest over {period(dt)}"
     p.append('<!doctype html><html lang="nl"><head><meta charset="utf-8">'
              '<meta name="viewport" content="width=device-width, initial-scale=1">'
              '<meta name="color-scheme" content="light dark">'
@@ -62,7 +72,7 @@ def render_html(digest, dt, paywalled: set[str], footer: str = "") -> str:
     p.append(f'<div class="muted" style="font-size:12px;letter-spacing:.14em;text-transform:uppercase;'
              f'color:{MUTED};font-weight:600;">Je digest</div>'
              f'<div style="font-size:28px;line-height:1.2;font-weight:700;letter-spacing:-.01em;'
-             f'margin:4px 0 0;">{escape(dutch_date(dt).capitalize())}</div>')
+             f'margin:4px 0 0;">{escape(period(dt))}</div>')
     if digest.intro:
         p.append(f'<p class="muted" style="margin:12px 0 0;font-size:16px;color:{MUTED};">'
                  f"{escape(digest.intro)}</p>")
@@ -110,7 +120,7 @@ def render_html(digest, dt, paywalled: set[str], footer: str = "") -> str:
 
 
 def render_text(digest, dt, paywalled: set[str], footer: str = "") -> str:
-    out = [f"JE DIGEST - {dutch_date(dt)}", ""]
+    out = [f"JE DIGEST - {period(dt)}", ""]
     if digest.intro:
         out += [digest.intro, ""]
     for section in digest.sections:

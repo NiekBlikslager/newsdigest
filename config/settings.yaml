@@ -21,24 +21,29 @@ models:
 
 limits:
   # Hard caps per run, to keep costs predictable
-  max_headlines_to_score: 400     # headlines sent to the cheap model
-  max_items_to_compose: 45        # best-scoring stories passed to the compose model
+  max_headlines_to_score: 600     # headlines sent to the cheap model (48 hours of feeds)
+  max_items_to_compose: 50        # best-scoring stories passed to the compose model
   min_score: 5                    # stories below this score (0-10) are dropped
   max_web_fetches: 3              # full articles the compose model may read
   select_max_tokens: 8000         # per scoring batch
   compose_max_tokens: 20000
 
 window:
-  hours: 24          # look back this many hours
-  monday_hours: 72   # on Mondays: include the weekend
+  hours: 48          # look back this many hours (the digest covers two days)
 
 schedule:
   timezone: Europe/Amsterdam
-  # The workflow starts at 06:40 local time (see .github/workflows/digest.yml) and
-  # sends as soon as the digest is ready, usually around 06:45.
-  # Runs that start more than 5 minutes before this time are skipped
+  # The digest goes out every other day. The workflow runs every day; the script
+  # decides. A day is a send day when the number of days since `anchor_date` is
+  # even. The anchor is itself a send day; move it one day to switch the rhythm.
+  every_days: 2
+  anchor_date: "2026-12-16"
+  # The workflow starts at 06:40 local time (see .github/workflows/digest.yml),
+  # composes the digest (a few minutes) and then waits until `send_at` to mail it.
+  # Runs that start more than 5 minutes before `start_at` are skipped
   # (in winter time the 04:40 and 05:10 UTC runs are too early).
   start_at: "06:40"
+  send_at: "07:00"
   latest_send_hour: 10       # a delayed GitHub run after 10:00 no longer sends
 
 # How many days to remember stories that were already in a digest

@@ -16,7 +16,8 @@ class ScoreList(BaseModel):
     scores: list[Score]
 
 
-SYSTEM = """Je beoordeelt nieuwskoppen voor een persoonlijke dagelijkse digest.
+SYSTEM = """Je beoordeelt nieuwskoppen voor een persoonlijke digest die om de dag verschijnt
+en de afgelopen twee dagen beslaat. Er is dus veel aanbod en weinig ruimte: wees streng.
 Je krijgt het profiel van de lezer en een lijst koppen (met id, bron, categorie, samenvatting).
 
 Geef elke kop een score van 0 tot 10:
