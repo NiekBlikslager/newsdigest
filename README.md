@@ -38,7 +38,9 @@ kandidaten), en er gaan ongeveer 15 digests per maand uit, dus **ongeveer €2-3
 
 ## Stappenplan
 
-### 1. Anthropic API-sleutel
+### 1. Anthropic API-sleutel (alleen voor lokaal draaien)
+
+*Voor de GitHub-workflow is dit niet meer nodig, zie "Anthropic zonder API-sleutel" bij stap 3.*
 
 1. Ga naar <https://platform.claude.com> en maak een account aan (of log in).
 2. **Billing**: koop een klein tegoed, bijvoorbeeld $5.
@@ -74,11 +76,25 @@ In deze repository: **Settings → Secrets and variables → Actions → New rep
 
 | Naam | Waarde |
 |---|---|
-| `ANTHROPIC_API_KEY` | de sleutel uit stap 1 |
+| ~~`ANTHROPIC_API_KEY`~~ | **niet meer nodig en niet meer instellen**: zie "Anthropic zonder API-sleutel" hieronder |
 | `RESEND_API_KEY` | de sleutel uit stap 2 |
 | `DIGEST_TO` | *optioneel*: ontvangstadres. Overschrijft `settings.yaml`, handig omdat deze repo openbaar is. |
 
 Sleutels komen nooit in de code of in de repository.
+
+#### Anthropic zonder API-sleutel (workload identity federation)
+
+De workflow gebruikt geen API-sleutel meer, dus er is niets dat verloopt. Bij elke run vraagt
+GitHub een kortlevend identiteitstoken aan (`permissions: id-token: write`), dat de Anthropic
+SDK omwisselt voor een toegangstoken. Dat is ingesteld in de Anthropic Console
+(*Federation* → regel voor `NiekBlikslager/newsdigest`, branch `refs/heads/main`, serviceaccount
+`newsdigest`). De niet-geheime ID's staan in `.github/workflows/digest.yml`.
+
+- **Zet nooit `ANTHROPIC_API_KEY` terug in de workflow of als secret**: een API-sleutel gaat
+  voor op de federatie en een verlopen sleutel laat de digest dan mislukken.
+- De regel geldt alleen voor runs vanaf `main`. Een dry-run vanaf een andere branch krijgt
+  geen toegang; merge eerst.
+- Lokaal draaien kan nog steeds met `ANTHROPIC_API_KEY` of `ant auth login`.
 
 ### 4. Testen en activeren
 

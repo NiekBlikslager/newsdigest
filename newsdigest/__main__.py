@@ -123,8 +123,8 @@ def run(mode: str) -> int:
             print("Skipping: digest already sent today.")
             return 0
     if mode == "scheduled":
-        if not os.environ.get("ANTHROPIC_API_KEY"):
-            print("Skipping: ANTHROPIC_API_KEY is not set yet (see README).")
+        if not (os.environ.get("ANTHROPIC_API_KEY") or os.environ.get("ANTHROPIC_IDENTITY_TOKEN_FILE")):
+            print("Skipping: no Anthropic credentials (API key or workload identity, see README).")
             return 0
         reason = check_schedule(settings, state, now)
         if reason:
