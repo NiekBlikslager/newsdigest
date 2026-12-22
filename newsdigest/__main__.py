@@ -23,7 +23,7 @@ from zoneinfo import ZoneInfo
 import anthropic
 
 from . import render
-from .collect import collect
+from .collect import add_article_texts, collect
 from .compose import compose_digest
 from .config import OUTPUT_DIR, load_profile, load_settings, load_sources
 from .dedupe import drop_already_sent, group_stories
@@ -174,6 +174,8 @@ def run(mode: str) -> int:
     # 4. Compose with the stronger model
     digest = None
     if best:
+        n = add_article_texts(best, limits.get("article_chars", 2500))
+        print(f"Article text found for {n} of {len(best)} stories.")
         print(f"Composing with {settings['models']['compose']}...")
         digest, usage = compose_digest(client, best, scores, profile, recent, settings, now)
         print(f"  compose usage: {usage}")

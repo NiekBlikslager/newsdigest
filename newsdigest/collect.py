@@ -82,3 +82,35 @@ def collect(sources: list[dict], hours: int) -> tuple[list[dict], list[str]]:
             print(f"  {source['name']}: {len(recent)} recent / {len(fetched)}")
             items.extend(recent)
     return items, failed
+
+
+def article_text(page: str, max_chars: int) -> str:
+    """Rough main text of an article page: all paragraphs of some length."""
+    page = re.sub(r"(?is)<(script|style|noscript|nav|footer|aside|form)\b.*?</\1>", " ", page)
+    paragraphs = [clean_text(p, 5000) for p in re.findall(r"(?is)<p\b[^>]*>(.*?)</p>", page)]
+    text = " ".join(dict.fromkeys(p for p in paragraphs if len(p) >= 60))
+    return text[:max_chars] if len(text) >= 300 else ""  # less is a cookie wall or video page
+
+
+def add_article_texts(groups: list[dict], max_chars: int) -> int:
+    """Put the text of one open (non-paywalled) article in g["text"], so the compose model
+    has enough facts for a full paragraph. Failures are fine: then only the feed summary
+    is used. Returns the number of stories with a text."""
+    def fetch(g):
+        for link in [it["link"] for it in [g, *g["others"]] if not it["paywall"]][:2]:
+            try:
+                resp = requests.get(link, headers={"User-Agent": USER_AGENT}, timeout=10)
+                resp.raise_for_status()
+                if "charset" not in resp.headers.get("Content-Type", "").lower():
+                    resp.encoding = "utf-8"
+                text = article_text(resp.text, max_chars)
+            except Exception:  # one unreadable page must not stop the run
+                continue
+            if text:
+                return text
+        return ""
+
+    with ThreadPoolExecutor(max_workers=12) as pool:
+        for g, text in zip(groups, pool.map(fetch, groups)):
+            g["text"] = text
+    return sum(1 for g in groups if g["text"])

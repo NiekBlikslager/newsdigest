@@ -31,7 +31,7 @@ RSS-feeds ──> verzamelen ──> ontdubbelen ──> scoren ──> samenste
 
 **Kosten.** Het scoren van ~300 koppen met Claude Haiku kost minder dan een cent. Het
 samenstellen met Claude Sonnet kost naar schatting 10 à 20 cent per digest (twee dagen aan
-kandidaten), en er gaan ongeveer 15 digests per maand uit, dus **ongeveer €2-3 per maand**. Wil je betere teksten, zet dan in `settings.yaml` `compose: claude-opus-5-5`
+kandidaten, met artikeltekst), en er gaan ongeveer 15 digests per maand uit, dus **ongeveer €2-3 per maand**. Wil je betere teksten, zet dan in `settings.yaml` `compose: claude-opus-5-5`
 (ongeveer twee keer zo duur). Harde limieten per run staan onder `limits:`.
 
 ---

@@ -24,7 +24,8 @@ limits:
   max_headlines_to_score: 600     # headlines sent to the cheap model (48 hours of feeds)
   max_items_to_compose: 50        # best-scoring stories passed to the compose model
   min_score: 5                    # stories below this score (0-10) are dropped
-  max_web_fetches: 8              # full articles the compose model may read
+  max_web_fetches: 3              # full articles the compose model may read
+  article_chars: 2500             # article text per story given to the compose model
   select_max_tokens: 8000         # per scoring batch
   compose_max_tokens: 20000
 
