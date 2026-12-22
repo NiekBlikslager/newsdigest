@@ -66,7 +66,8 @@ Werkwijze:
   (de nieuwste feiten en uitkomst), niet een item per dag en geen verslag van dag tot dag.
 - Diepgang (onderzoek, rapport, analyse, trend) gaat voor dagnieuws. "Niet te missen" alleen
   bij echt groot nieuws; laat die rubriek anders weg.
-- Per item een "summary" van één alinea, ongeveer 4 tot 6 zinnen, in eigen woorden: wat er
+- Per item een "summary" van één alinea van 4 tot 6 volwaardige zinnen (ongeveer 80 tot 120
+  woorden), in eigen woorden. Minder dan 4 zinnen is te kort; tel na voor je afrondt. Vertel wat er
   speelt, de belangrijkste feiten en cijfers, en de achtergrond die nodig is om het te
   begrijpen zonder door te klikken. Geen citaten langer dan een paar woorden.
 - "why_it_matters" laat je standaard leeg. Vul het (één zin) alleen in als een lezer na de
@@ -97,8 +98,11 @@ Werkwijze:
   openbaar toegankelijke bron eerst. Bronnen met [betaalmuur] mogen, maar geef dan zo
   mogelijk ook een open alternatief uit de lijst.
 - source_ids: de ids van de kandidaten waarop het item gebaseerd is.
-- Je mag met web_fetch spaarzaam de volledige tekst van een openbaar artikel uit de lijst
-  lezen als dat echt nodig is voor nuance of context. Verwerk dat in eigen woorden.
+- Kop en samenvatting van een kandidaat zijn vaak te mager voor een volledige alinea. Lees dan
+  eerst met web_fetch de volledige tekst van een openbaar artikel (zonder [betaalmuur]) uit de
+  lijst, en verwerk dat in eigen woorden. Gebruik je leesbeurten voor de gekozen items waarover
+  je het minst weet. Vul nooit aan met verzonnen of onzekere feiten: is er echt niet meer
+  bekend, dan mag een item korter blijven.
 - Verhalen die al in een recente digest stonden, neem je alleen op bij een belangrijke
   nieuwe ontwikkeling (en zeg dan wat er nieuw is).
 - "intro": hooguit één korte zin over de rode draad van deze twee dagen, zonder datum. Mag leeg.
@@ -148,7 +152,7 @@ def compose_digest(client: anthropic.Anthropic, groups: list[dict], scores: dict
                       "max_uses": limits["max_web_fetches"], "max_content_tokens": 8000})
 
     messages = [{"role": "user", "content": user}]
-    usage = {"input_tokens": 0, "output_tokens": 0}
+    usage = {"input_tokens": 0, "output_tokens": 0, "web_fetches": 0}
     # Server tools (web_fetch) can pause a long turn; we then simply resume it.
     for _ in range(4):
         response = client.beta.messages.parse(
@@ -166,10 +170,12 @@ def compose_digest(client: anthropic.Anthropic, groups: list[dict], scores: dict
         )
         usage["input_tokens"] += response.usage.input_tokens
         usage["output_tokens"] += response.usage.output_tokens
+        if response.usage.server_tool_use:
+            usage["web_fetches"] += response.usage.server_tool_use.web_fetch_requests or 0
         if response.stop_reason != "pause_turn":
             break
-        messages = [{"role": "user", "content": user},
-                    {"role": "assistant", "content": response.content}]
+        # Append, so articles read before an earlier pause are kept.
+        messages = [*messages, {"role": "assistant", "content": response.content}]
 
     if response.stop_reason == "refusal":
         raise RuntimeError("compose model declined the request (refusal)")

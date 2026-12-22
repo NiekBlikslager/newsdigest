@@ -60,7 +60,7 @@ Niet opnemen: uitspraken, posts, dreigementen, ruzies en ophef. Maximaal **één
 
 - Taal: Nederlands, ook als de bron Engels is.
 - Scanbaar, ongeveer 10 minuten leestijd: ongeveer 8 tot 14 items in totaal. Omdat de digest twee dagen beslaat, is er meer aanbod dan ruimte: wees strenger in de selectie, niet uitgebreider.
-- Per item één alinea van ongeveer 4 tot 6 zinnen in eigen woorden, met genoeg context om het verhaal te begrijpen zonder door te klikken. Geen letterlijke citaten van meer dan een paar woorden.
+- Per item één volwaardige alinea van 4 tot 6 zinnen (ongeveer 80 tot 120 woorden) in eigen woorden, met genoeg context om het verhaal te begrijpen zonder door te klikken. Geen letterlijke citaten van meer dan een paar woorden.
 - "Waarom het ertoe doet" is een uitzondering, geen standaardonderdeel: alleen toevoegen (1 zin) als het belang niet al duidelijk is uit de tekst zelf. Bij de meeste items dus weglaten.
 - Progressieve en conservatieve perspectieven **alleen** als het onderwerp echt maatschappelijk gepolariseerd is: links en rechts zijn het fundamenteel oneens over de beoordeling of over de oplossing (bijvoorbeeld klimaatbeleid, belastingen, abortus). Vat dan kort samen wat links/progressieve en rechts/conservatieve commentatoren zeggen, en waar de feiten het over eens zijn. Niet bij gewoon nieuws, sport, wetenschap of onderwerpen waarover brede overeenstemming bestaat. Verwacht dit bij hooguit 1 of 2 items per digest, en vaak bij geen enkel item.
 - Opinie altijd als opinie markeren.
