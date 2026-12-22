@@ -34,7 +34,7 @@ class Perspectives(BaseModel):
 class Item(BaseModel):
     headline: str
     summary: str                         # one paragraph (4-6 sentences), own words
-    why_it_matters: str | None = None    # 1 sentence of context, optional
+    why_it_matters: str | None = None    # 1 sentence, only if not clear from summary
     perspectives: Perspectives | None = None
     is_opinion: bool = False
     links: list[Link]
@@ -69,7 +69,12 @@ Werkwijze:
 - Per item een "summary" van één alinea, ongeveer 4 tot 6 zinnen, in eigen woorden: wat er
   speelt, de belangrijkste feiten en cijfers, en de achtergrond die nodig is om het te
   begrijpen zonder door te klikken. Geen citaten langer dan een paar woorden.
-  Voeg waar het helpt één zin "waarom dit ertoe doet" toe (niet herhalen wat al in de alinea staat).
+- "why_it_matters" laat je standaard leeg. Vul het (één zin) alleen in als een lezer na de
+  alinea nog niet begrijpt waarom het verhaal van belang is. Herhaal nooit wat al in de alinea
+  staat of er logisch uit volgt.
+- Zorg voor iets meer positief nieuws (vooruitgang, doorbraken, werkende oplossingen, successen).
+  Negatief nieuws neem je alleen op als het belangrijk is. Bij ongeveer gelijke kwaliteit kies
+  je het positieve verhaal. Belangrijk slecht nieuws laat je niet weg en maak je niet mooier.
 - "perspectives" vul je ALLEEN in als het onderwerp echt maatschappelijk gepolariseerd is:
   links en rechts zijn het fundamenteel oneens over de beoordeling of over de oplossing
   (bijvoorbeeld klimaatbeleid, belastingen, abortus). Geef dan de sterkste progressieve en de

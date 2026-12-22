@@ -27,7 +27,8 @@ Geef elke kop een score van 0 tot 10:
 - 0-4: past niet bij het profiel, incident, clickbait, kleine rel, of valt onder "niet opnemen"
 
 Geef "kind": "achtergrond" (analyse/onderzoek/trend), "nieuws" (gewone gebeurtenis) of "breaking" (echt groot).
-Waardeer diepgang hoger dan nieuwigheid. Volg de "niet opnemen"-regels strikt.
+Waardeer diepgang hoger dan nieuwigheid.
+Geef positief nieuws met inhoud (vooruitgang, doorbraak, werkende oplossing, succes) 1 punt extra. Negatief nieuws zonder grote gevolgen krijgt hooguit een 4; belangrijk negatief nieuws scoor je gewoon op belang. Volg de "niet opnemen"-regels strikt.
 Verhalen die al in een recente digest stonden (lijst onderaan) krijgen een lage score, tenzij er een belangrijke nieuwe ontwikkeling is.
 "reason": maximaal 8 woorden. Geef voor ELK id precies één score."""
 

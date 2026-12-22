@@ -9,6 +9,7 @@ Ik gebruik nieuws om de wereld te **begrijpen**, niet om de **laatste nieuwtjes*
 - grotere verhalen, trends, onderzoeken, rapporten en achtergronden voorrang geven boven dagelijkse incidenten;
 - alleen "breaking" nieuws bevatten als het echt groot is en ik het niet mag missen (denk aan oorlogsuitbraak, kabinetsval, grote ramp met nationale impact, ingrijpende uitspraak, grote sportprestatie);
 - de twee dagen samen bekijken: een verhaal dat zich in die twee dagen ontwikkeld heeft, is één item met de stand van nu, niet twee items;
+- iets meer **positief nieuws** bevatten: vooruitgang, doorbraken, oplossingen die werken, successen en mooie prestaties. Negatief nieuws alleen als het belangrijk is: het heeft grote gevolgen, of ik moet het weten om de wereld te begrijpen. Bij twee ongeveer even sterke verhalen gaat het positieve voor. Belangrijk slecht nieuws niet weglaten of mooier maken, en geen onbenullig feelgoodnieuws als opvulling;
 - genuanceerd zijn: bij echt gepolariseerde onderwerpen wil ik meerdere perspectieven (zie "Vorm van de digest"). Ik leun links, maar ik wil ook de sterkste rechtse argumenten kennen. Wees hier eerlijk in, geen stroman en geen strategische balans om de balans.
 
 Voorbeeld: "Er is een verkeersongeluk gebeurd" = niet opnemen. "Nieuw onderzoek: aantal verkeersdoden daalt al tien jaar, dit is waarom" = wel opnemen.
@@ -60,6 +61,6 @@ Niet opnemen: uitspraken, posts, dreigementen, ruzies en ophef. Maximaal **één
 - Taal: Nederlands, ook als de bron Engels is.
 - Scanbaar, ongeveer 10 minuten leestijd: ongeveer 8 tot 14 items in totaal. Omdat de digest twee dagen beslaat, is er meer aanbod dan ruimte: wees strenger in de selectie, niet uitgebreider.
 - Per item één alinea van ongeveer 4 tot 6 zinnen in eigen woorden, met genoeg context om het verhaal te begrijpen zonder door te klikken. Geen letterlijke citaten van meer dan een paar woorden.
-- Waar relevant 1 zin over waarom iets ertoe doet of hoe het in een groter geheel past.
+- "Waarom het ertoe doet" is een uitzondering, geen standaardonderdeel: alleen toevoegen (1 zin) als het belang niet al duidelijk is uit de tekst zelf. Bij de meeste items dus weglaten.
 - Progressieve en conservatieve perspectieven **alleen** als het onderwerp echt maatschappelijk gepolariseerd is: links en rechts zijn het fundamenteel oneens over de beoordeling of over de oplossing (bijvoorbeeld klimaatbeleid, belastingen, abortus). Vat dan kort samen wat links/progressieve en rechts/conservatieve commentatoren zeggen, en waar de feiten het over eens zijn. Niet bij gewoon nieuws, sport, wetenschap of onderwerpen waarover brede overeenstemming bestaat. Verwacht dit bij hooguit 1 of 2 items per digest, en vaak bij geen enkel item.
 - Opinie altijd als opinie markeren.
